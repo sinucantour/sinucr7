@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sinucan - Servicio profesional de paseo canino en Montería, Córdoba. Paseos, baño, spa y guardería para el cuidado integral de tu mejor amigo.">
+  <meta name="keywords"
+    content="paseo de perros, monteria, paseador de perros, sinucan, mascotas monteria, guarderia canina, baño canino, spa para perros">
+  <meta name="author" content="Sinucan">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Sinucan | Paseo Canino Profesional en Montería">
+  <meta property="og:description"
+    content="Servicio profesional de paseo canino en Montería, Córdoba. Cuidamos a tu mascota con amor y experiencia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sinucan.com">
+  <meta property="og:image" content="https://sinucan.com/img/banner1.png">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ff9800">
+  <link rel="canonical" href="https://sinucan.com">
+
+  <title>Sinucan | Paseo Canino Profesional en Montería</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Apple Mobile Web App -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sinucan">
+  
+  <!-- Additional Performance Meta Tags -->
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- Preconnect para recursos externos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="dns-prefetch" href="https://wa.me">
+
+  <!-- Optimized font loading -->
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    as="style">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Galería optimizada (reemplaza animaciones de galería) -->
+  <link rel="stylesheet" href="gallery-optimized.css">
+  <!-- Optimizaciones de rendimiento -->
+  <link rel="stylesheet" href="optimize-performance.css">
+  <style>
+    /* Critical CSS - Reduce CLS */
+    :root { --primary: #ff954d; }
+    .navbar { position: fixed; width: 100%; }
+  </style>
+  <!-- FontAwesome cargado con baja prioridad -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print"
+    onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </noscript>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#inicio" class="nav-logo">Sinu<span>can</span> 🐾</a>
+      <ul class="nav-menu">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Quiénes Somos</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#tips" class="nav-link">Tips</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="inicio">
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <picture>
+          <img src="img/banner_1.png" alt="Sinucan Paseo canino" loading="eager" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-slide">
+        <picture>
+          <source srcset="img/banner_2.webp" type="image/webp">
+          <img src="img/banner2.png" alt="Sinucan expertos" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-slide">
+        <picture>
+          <img src="img/banner_3.png" alt="Sinucan baño canino" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-slide">
+        <picture>
+          <img src="img/banner_4.png" alt="Sinucan equipo" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="hero-slide">
+        <picture>
+          <source srcset="img/banner_5.webp" type="image/webp">
+          <img src="img/banner_1.png" alt="Sinucan servicio" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
+
+    <!-- Contenedores de texto (Side Content) -->
+    <div class="hero-content">
+      <div id="walk-status-box" class="walk-status-badge reveal">
+        <span>🕒</span> Cargando estado del clima...
+      </div>
+      <div class="hero-slide-content active">
+        <h1 class="section-title" style="color:var(--text-main); margin-bottom:10px; font-size: 2.2rem; text-align:left;">En Sinucan tu mascota merece el mejor paseo</h1>
+        <p class="section-subtitle" style="text-align:left; margin-bottom: 15px;">Cuidamos, paseamos y consentimos a tu mejor amigo con amor y dedicación.</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn btn-primary btn-tiny"><i class="fas fa-calendar-check"></i> Reservar Paseo</a>
+          <a href="#servicios" class="btn btn-outline btn-tiny"><i class="fas fa-info-circle"></i> Más Info</a>
+        </div>
+      </div>
+      <div class="hero-slide-content">
+        <h1 class="section-title" style="color:var(--text-main); margin-bottom:10px; font-size: 2.2rem; text-align:left;">Sinucan: Paseos seguros y confiables</h1>
+        <p class="section-subtitle" style="text-align:left; margin-bottom: 15px;">Entendemos que tu perro es familia, por eso ofrecemos el mejor servicio de la ciudad.</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn btn-primary btn-tiny"><i class="fas fa-calendar-check"></i> Reservar Paseo</a>
+          <a href="#servicios" class="btn btn-outline btn-tiny"><i class="fas fa-info-circle"></i> Más Info</a>
+        </div>
+      </div>
+      <div class="hero-slide-content">
+        <h1 class="section-title" style="color:var(--text-main); margin-bottom:10px; font-size: 2.2rem; text-align:left;">Limpieza y bienestar con Sinucan</h1>
+        <p class="section-subtitle" style="text-align:left; margin-bottom: 15px;">Servicio de baño y peluquería excepcional para que tu mascota siempre esté radiante.</p>
+        <div class="hero-buttons">
+          <a href="#servicios" class="btn btn-primary btn-tiny"><i class="fas fa-bath"></i> Reservar Baño</a>
+          <a href="#tienda" class="btn btn-outline btn-tiny"><i class="fas fa-shopping-bag"></i> Ver Tienda</a>
+        </div>
+      </div>
+      <div class="hero-slide-content">
+        <h1 class="section-title" style="color:var(--text-main); margin-bottom:10px; font-size: 2.2rem; text-align:left;">Un equipo apasionado por tu mascota</h1>
+        <p class="section-subtitle" style="text-align:left; margin-bottom: 15px;">Expertos con amor por los animales, dedicados a brindar el mejor cuidado en Montería.</p>
+        <div class="hero-buttons">
+          <a href="#nosotros" class="btn btn-primary btn-tiny"><i class="fas fa-heart"></i> Quiénes Somos</a>
+          <a href="#contacto" class="btn btn-outline btn-tiny"><i class="fas fa-phone"></i> Contáctanos</a>
+        </div>
+      </div>
+      <div class="hero-slide-content">
+        <h1 class="section-title" style="color:var(--text-main); margin-bottom:10px; font-size: 2.2rem; text-align:left;">Sinucan Food: Nutrición para tu perro</h1>
+        <p class="section-subtitle" style="text-align:left; margin-bottom: 15px;">Snacks y alimentos naturales preparados con amor para mantener a tu mascota sana y feliz.</p>
+        <div class="hero-buttons">
+          <a href="#sinucan-food" class="btn btn-primary btn-tiny"><i class="fas fa-bone"></i> Ver Sinucan Food</a>
+          <a href="#tienda" class="btn btn-outline btn-tiny"><i class="fas fa-shopping-bag"></i> Ver Tienda</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-overlay"></div>
+    <button class="hero-nav prev"><i class="fas fa-chevron-left"></i></button>
+    <button class="hero-nav next"><i class="fas fa-chevron-right"></i></button>
+    <div class="hero-dots">
+      <div class="hero-dot active"></div>
+      <div class="hero-dot"></div>
+      <div class="hero-dot"></div>
+      <div class="hero-dot"></div>
+      <div class="hero-dot"></div>
+    </div>
+    <div class="hero-stat-bar" style="display:none;"></div>
+  </section>
+
+  <!-- Quiénes Somos -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <h2 class="section-title reveal">Quiénes Somos</h2>
+      <p class="section-subtitle reveal">Conoce la esencia de Sinucan</p>
+      
+      <div class="about-wrapper">
+        <div class="about-text-side">
+          <div class="about-header-card reveal">
+            <div class="about-header-icon"><i class="fas fa-paw"></i></div>
+            <p class="about-intro">En <strong>Sinucan</strong> somos un equipo apasionado por el bienestar animal en Montería. Con <strong>más de 5 años de experiencia</strong>, ofrecemos paseos expertos, baños y spa, garantizando que cada mascota reciba atención y ejercicio de calidad.</p>
+          </div>
+          
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <div class="about-icon">🎯</div>
+              <h3>Misión</h3>
+              <p>Brindar un servicio seguro y confiable, mejorando la calidad de vida de las mascotas.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="about-icon">💜</div>
+              <h3>Filosofía</h3>
+              <p>Cada mascota es familia. Trabajamos con respeto y responsabilidad absoluta.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="about-icon">👥</div>
+              <h3>Nuestro Equipo</h3>
+              <p>Paseadores expertos con mínimo 2 años de experiencia y conocimientos en primeros auxilios.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-side reveal">
+          <div class="about-img-container">
+            <img src="img/gallery_dogs.png" alt="Nuestro Equipo Sinucan">
+            <div class="about-img-badge">Montería, Córdoba 🐾</div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Números de Confianza -->
+      <div class="trust-numbers reveal">
+        <div class="trust-item">
+          <span class="trust-number">5+</span>
+          <span class="trust-label">Años de Experiencia</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-number">50+</span>
+          <span class="trust-label">Mascotas Felices</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-number">100%</span>
+          <span class="trust-label">Cobertura Urbana</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-number">4.9⭐</span>
+          <span class="trust-label">Calificación</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <h2 class="section-title reveal">Nuestros Servicios</h2>
+      <p class="section-subtitle reveal">Planes diseñados para cada necesidad</p>
+      <div class="services-tabs reveal">
+        <button class="tab-btn active" data-tab="tab-paseos">🐕 Paseos</button>
+        <button class="tab-btn" data-tab="tab-bano">🛁 Baño</button>
+        <button class="tab-btn" data-tab="tab-tienda">🛒 Tienda</button>
+        <button class="tab-btn" data-tab="tab-food">🍪 Sinucan Food</button>
+      </div>
+
+      <!-- Tab Paseos -->
+      <div class="tab-content active" id="tab-paseos">
+        <!-- Guía de tipos de perro -->
+        <div class="dog-type-guide reveal">
+          <h3 class="guide-title">🐾 ¿Cuál plan es ideal para tu perro?</h3>
+          <div class="dog-type-grid">
+            <div class="dog-type-card type-calm">
+              <div class="dog-type-icon">🛋️</div>
+              <h4>Energía Baja</h4>
+              <p>Perros senior o razas muy tranquilas que prefieren olfatear y caminar lento.</p>
+              <span class="dog-type-recommend">Recomendado: 30 min</span>
+            </div>
+            <div class="dog-type-card type-medium">
+              <div class="dog-type-icon">🐕</div>
+              <h4>Energía Media</h4>
+              <p>La mayoría de los perros. Necesitan ejercicio moderado y socialización activa.</p>
+              <span class="dog-type-recommend">Recomendado: 45 min</span>
+            </div>
+            <div class="dog-type-card type-energetic">
+              <div class="dog-type-icon">⚡</div>
+              <h4>Energía Alta</h4>
+              <p>Razas de trabajo o cachorros que necesitan correr y descargar mucha energía.</p>
+              <span class="dog-type-recommend">Recomendado: 1 hora</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="text-align:center;font-family:var(--font-heading);margin-bottom:8px;font-size:1.4rem;">Paseos de 1
+          Jornada <span style="color:var(--text-muted);font-size:.9rem;">(1 paseo al día)</span></h3>
+        <p style="text-align:center;color:var(--text-muted);margin-bottom:30px;font-size:.9rem;">Ideal para mantener a
+          tu mascota activa y feliz</p>
+        <div class="plans-grid">
+          <div class="plan-card reveal">
+            <div class="plan-icon">🐾</div>
+            <h3>Plan Básico</h3>
+            <div class="plan-duration">⏱ 30 minutos</div>
+            <div class="plan-price">$160.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>1 paseo diario (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+          <div class="plan-card featured reveal">
+            <div class="plan-icon">⭐</div>
+            <h3>Plan Estándar</h3>
+            <div class="plan-duration">⏱ 45 minutos</div>
+            <div class="plan-price">$190.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>1 paseo diario (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-primary" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-icon">🏅</div>
+            <h3>Plan Premium</h3>
+            <div class="plan-duration">⏱ 1 hora</div>
+            <div class="plan-price">$220.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>1 paseo diario (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+        </div>
+        <h3 style="text-align:center;font-family:var(--font-heading);margin:50px 0 8px;font-size:1.4rem;">Paseos de 2
+          Jornadas <span style="color:var(--text-muted);font-size:.9rem;">(2 paseos al día)</span></h3>
+        <p style="text-align:center;color:var(--text-muted);margin-bottom:30px;font-size:.9rem;">Para mascotas con mucha
+          energía</p>
+        <div class="plans-grid">
+          <div class="plan-card reveal">
+            <div class="plan-icon">🐾🐾</div>
+            <h3>Doble Básico</h3>
+            <div class="plan-duration">⏱ 30 min × 2</div>
+            <div class="plan-price">$210.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>2 paseos diarios (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+          <div class="plan-card featured reveal">
+            <div class="plan-icon">⭐⭐</div>
+            <h3>Doble Estándar</h3>
+            <div class="plan-duration">⏱ 45 min × 2</div>
+            <div class="plan-price">$260.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>2 paseos diarios (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-primary" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-icon">🏅🏅</div>
+            <h3>Doble Premium</h3>
+            <div class="plan-duration">⏱ 1 hora × 2</div>
+            <div class="plan-price">$300.000<span>/mes</span></div>
+            <ul class="plan-features">
+              <li>2 paseos diarios (Lun-Sáb)</li>
+              <li>Seguimiento por GPS</li>
+              <li>Hidratación incluida</li>
+              <li>Reporte: Orina/Popó/Fotos</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Contratar</a>
+          </div>
+        </div>
+        <h3 style="text-align:center;font-family:var(--font-heading);margin:50px 0 8px;font-size:1.4rem;">Paseos
+          Individuales</h3>
+        <div class="plans-grid" style="max-width:700px;margin:20px auto 0;">
+          <div class="plan-card reveal">
+            <div class="plan-icon">📅</div>
+            <h3>Paseo Diario</h3>
+            <div class="plan-duration">Cuando quieras</div>
+            <div class="plan-price">$15.000<span>/paseo</span></div>
+            <ul class="plan-features">
+              <li>Sin compromiso mensual</li>
+              <li>30 min - 1 hora</li>
+              <li>Agendar por WhatsApp</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Agendar</a>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-icon">🌞</div>
+            <h3>Paseo Dominical</h3>
+            <div class="plan-duration">Domingos y festivos</div>
+            <div class="plan-price">$20.000<span>/paseo</span></div>
+            <ul class="plan-features">
+              <li>Paseos especiales</li>
+              <li>Rutas premium</li>
+              <li>Mayor duración</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Agendar</a>
+          </div>
+        </div>
+
+        <!-- Recomendador de Planes -->
+        <div class="plan-recommender reveal" id="recomendador">
+          <h3><i class="fas fa-magic" style="color:var(--primary); margin-right:10px;"></i> ¿No sabes qué plan elegir?</h3>
+          <p>Responde estas 3 preguntas y te recomendaremos el plan ideal para tu mascota.</p>
+          
+          <div class="recommender-steps">
+            <div class="recommender-step" id="step-1">
+              <h4>1. ¿Qué nivel de energía tiene tu perro?</h4>
+              <div class="recommender-options">
+                <label class="rec-option"><input type="radio" name="energy" value="low"> <span>Baja (Prefiere dormir, paseos cortos)</span></label>
+                <label class="rec-option"><input type="radio" name="energy" value="medium"> <span>Media (Juega un rato, pero se cansa)</span></label>
+                <label class="rec-option"><input type="radio" name="energy" value="high"> <span>Alta (Inagotable, necesita correr)</span></label>
+              </div>
+            </div>
+            
+            <div class="recommender-step" id="step-2" style="display:none;">
+              <h4>2. ¿Pasa mucho tiempo solo en casa?</h4>
+              <div class="recommender-options">
+                <label class="rec-option"><input type="radio" name="alone" value="yes"> <span>Sí, casi todo el día</span></label>
+                <label class="rec-option"><input type="radio" name="alone" value="no"> <span>No, siempre hay alguien</span></label>
+              </div>
+            </div>
+
+            <div class="recommender-step" id="step-3" style="display:none;">
+              <h4>3. ¿Tiene problemas de comportamiento? (Muerde cosas, ansiedad)</h4>
+              <div class="recommender-options">
+                <label class="rec-option"><input type="radio" name="behavior" value="yes"> <span>Sí, un poco</span></label>
+                <label class="rec-option"><input type="radio" name="behavior" value="no"> <span>No, es un ángel</span></label>
+              </div>
+            </div>
+
+            <div class="recommender-result" id="rec-result" style="display:none;">
+              <h4>🎉 El plan ideal para tu mascota es:</h4>
+              <div class="rec-result-card">
+                <h5 id="rec-plan-name">Plan Estándar</h5>
+                <p id="rec-plan-desc">Perfecto para mantener un buen equilibrio físico y mental.</p>
+                <a href="#contacto" class="btn btn-primary" style="margin-top:15px;">Me interesa</a>
+              </div>
+              <button class="btn btn-outline btn-sm" onclick="resetRecommender()" style="margin-top:15px;">Volver a intentar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Baño -->
+      <div class="tab-content" id="tab-bano">
+        <div class="plans-grid" style="max-width:900px;margin:0 auto;">
+          <div class="plan-card reveal">
+            <div class="plan-icon">🛁</div>
+            <h3>Baño Básico</h3>
+            <div class="plan-price">$25.000</div>
+            <ul class="plan-features">
+              <li>Baño con shampoo especial</li>
+              <li>Secado completo</li>
+              <li>Perfume canino</li>
+              <li>Limpieza de oídos</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Reservar</a>
+          </div>
+          <div class="plan-card featured reveal">
+            <div class="plan-icon">✨</div>
+            <h3>Baño Premium</h3>
+            <div class="plan-price">$40.000</div>
+            <ul class="plan-features">
+              <li>Baño spa completo</li>
+              <li>Corte de uñas</li>
+              <li>Cepillado profundo</li>
+              <li>Limpieza dental básica</li>
+              <li>Perfume premium</li>
+              <li>Lazo o pañoleta</li>
+            </ul><a href="#contacto" class="btn btn-primary" style="width:100%;justify-content:center">Reservar</a>
+          </div>
+          <div class="plan-card reveal">
+            <div class="plan-icon">🐩</div>
+            <h3>Baño + Corte</h3>
+            <div class="plan-price">$55.000</div>
+            <ul class="plan-features">
+              <li>Todo del plan Premium</li>
+              <li>Corte de pelo a medida</li>
+              <li>Tratamiento hidratante</li>
+              <li>Deslanado (si aplica)</li>
+            </ul><a href="#contacto" class="btn btn-outline" style="width:100%;justify-content:center">Reservar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Tienda -->
+      <div class="tab-content" id="tab-tienda">
+        <div class="store-grid">
+          <div class="product-card reveal">
+            <div class="product-badge">Top Ventas</div>
+            <div class="product-img"><span>🦴</span></div>
+            <div class="product-info">
+              <h4>Collar Premium LED</h4>
+              <p>Collar con luz LED recargable para paseos nocturnos seguros.</p>
+              <div class="product-price" data-price="35000">$35.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$35.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Collar Premium LED', 35000)"><i class="fas fa-cart-plus"
+                  style="margin-right:8px"></i> Comprar</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img"><span>🎾</span></div>
+            <div class="product-info">
+              <h4>Kit de Juguetes</h4>
+              <p>Set de 5 juguetes resistentes para horas de diversión.</p>
+              <div class="product-price" data-price="28000">$28.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$28.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Kit de Juguetes', 28000)"><i class="fas fa-cart-plus" style="margin-right:8px"></i>
+                Comprar</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img"><span>🎒</span></div>
+            <div class="product-info">
+              <h4>Arnés Ergonómico</h4>
+              <p>Arnés ajustable anti-tirón para paseos cómodos.</p>
+              <div class="product-price" data-price="45000">$45.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$45.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Arnés Ergonómico', 45000)"><i class="fas fa-cart-plus" style="margin-right:8px"></i>
+                Comprar</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-badge" style="background:var(--accent);">Nuevo</div>
+            <div class="product-img"><span>🥣</span></div>
+            <div class="product-info">
+              <h4>Bebedero Portátil</h4>
+              <p>Botella con bebedero integrado para paseos largos.</p>
+              <div class="product-price" data-price="22000">$22.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$22.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Bebedero Portátil', 22000)"><i class="fas fa-cart-plus"
+                  style="margin-right:8px"></i> Comprar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Sinucan Food -->
+      <div class="tab-content" id="tab-food">
+        <div style="text-align:center;margin-bottom:30px;" class="reveal">
+          <picture>
+            <source srcset="img/sinucan_food.webp" type="image/webp">
+            <img loading="lazy" decoding="async" src="img/sinucan_food.png" alt="Sinucan Food"
+              style="max-width:500px;margin:0 auto;border-radius:var(--radius);">
+          </picture>
+        </div>
+        <div class="food-grid">
+          <div class="product-card reveal">
+            <div class="product-badge" style="background:var(--accent);">100% Natural</div>
+            <div class="product-img"><span>🍪</span></div>
+            <div class="product-info">
+              <h4>Galletas Artesanales</h4>
+              <p>Galletas horneadas con ingredientes naturales y saludables.</p>
+              <div class="product-price" data-price="12000">$12.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$12.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Galletas Artesanales', 12000)"><i class="fas fa-cart-plus"
+                  style="margin-right:8px"></i> Pedir</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img"><span>🧁</span></div>
+            <div class="product-info">
+              <h4>Postres Caninos</h4>
+              <p>Cupcakes y brownies especiales aptos para perros.</p>
+              <div class="product-price" data-price="15000">$15.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$15.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Postres Caninos', 15000)"><i class="fas fa-cart-plus" style="margin-right:8px"></i>
+                Pedir</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img"><span>🍦</span></div>
+            <div class="product-info">
+              <h4>Helados para Perros</h4>
+              <p>Helados refrescantes de yogurt y frutas naturales.</p>
+              <div class="product-price" data-price="8000">$8.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$8.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Helados para Perros', 8000)"><i class="fas fa-cart-plus"
+                  style="margin-right:8px"></i> Pedir</a>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-badge">Especial</div>
+            <div class="product-img"><span>🎂</span></div>
+            <div class="product-info">
+              <h4>Torta de Cumpleaños</h4>
+              <p>Torta personalizada para celebrar a tu peludo.</p>
+              <div class="product-price" data-price="35000">$35.000</div>
+              <div class="product-quantity">
+                <button class="qty-btn-local" onclick="updateProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                <input type="text" class="qty-input-local" value="1" readonly>
+                <button class="qty-btn-local" onclick="updateProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+              </div>
+              <div class="product-subtotal">Subtotal: <span>$35.000</span></div>
+              <a href="javascript:void(0)" class="product-btn"
+                onclick="addWithQty(this, 'Torta de Cumpleaños', 35000)"><i class="fas fa-cart-plus"
+                  style="margin-right:8px"></i> Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculadora de Edad (Sorpresa) -->
+        <div class="calculator-box reveal" style="margin-top: 60px;">
+          <div class="calc-header">
+            <h3 style="margin-bottom:10px;">📊 Calculadora de Edad Perruna</h3>
+            <p>¿Sabías que un año perruno no siempre son 7 humanos? Calcula la edad real de tu mejor amigo.</p>
+          </div>
+          <div class="calc-content-wrap" style="display:flex; gap:30px; align-items:center; margin-top:30px; flex-wrap:wrap;">
+            <div class="calc-form" style="flex:1; min-width:300px;">
+              <div class="calc-input-group" style="margin-bottom:15px;">
+                <label style="display:block; margin-bottom:5px; font-weight:600;">Tamaño del perro:</label>
+                <select id="dog-size" style="width:100%; padding:10px; border-radius:10px; border:2px solid rgba(0,0,0,0.1);">
+                  <option value="small">Pequeño (menos de 10kg)</option>
+                  <option value="medium">Mediano (10-25kg)</option>
+                  <option value="large">Grande (más de 25kg)</option>
+                </select>
+              </div>
+              <div class="calc-input-group" style="margin-bottom:20px;">
+                <label style="display:block; margin-bottom:5px; font-weight:600;">Edad en años:</label>
+                <input type="number" id="dog-years" min="0" max="25" value="1" style="width:100%; padding:10px; border-radius:10px; border:2px solid rgba(0,0,0,0.1);">
+              </div>
+              <button class="btn btn-primary" onclick="calculateDogAge()" style="width: 100%; justify-content: center;">Calcular Edad Humana</button>
+            </div>
+            <div id="calc-result" class="calc-result" style="flex:1; min-width:300px; text-align:center; padding:30px; background:rgba(245,158,11,0.1); border-radius:20px; display:none; animation:fadeIn 0.5s;">
+              <div class="result-number" style="font-size:4rem; font-weight:800; color:var(--primary);"><span id="human-years">0</span></div>
+              <p style="font-weight:700; margin-top:5px;">años humanos aproximadamente</p>
+              <p id="age-msg" style="font-size:0.9rem; color:var(--text-muted); margin-top:10px;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Experiencia Sinucan (Timeline) -->
+  <section class="timeline-section" id="experiencia">
+    <div class="container">
+      <h2 class="section-title reveal">Experiencia Sinucan</h2>
+      <p class="section-subtitle reveal">¿Cómo es un día de aventura con nosotros?</p>
+      
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content">
+            <h4>🚐 Recogida Segura</h4>
+            <p>Llegamos a tu puerta con puntualidad y alegría para saludar a tu mejor amigo.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h4>🌳 Paseo y Socialización</h4>
+            <p>Exploramos parques y rutas seguras donde tu perro puede olfatear, jugar y socializar.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h4>💧 Hidratación y Descanso</h4>
+            <p>Aseguramos pausas para hidratación y momentos de calma bajo la sombra.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">4</div>
+          <div class="timeline-content">
+            <h4>📱 Reporte Digital</h4>
+            <p>Recibes fotos y un resumen del recorrido en tu WhatsApp para tu tranquilidad.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">5</div>
+          <div class="timeline-content">
+            <h4>🏠 Entrega Feliz</h4>
+            <p>Tu perro regresa a casa relajado, ejercitado y listo para una siesta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="testimonials-section">
+    <div class="container">
+      <h2 class="section-title reveal">Lo que dicen los dueños</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Excelente servicio. Mi perro Bruno siempre se emociona cuando ve llegar a su paseador. Muy recomendado."</p>
+          <div class="testi-author">
+            <strong>María Fernanda</strong>
+            <span>Dueña de Bruno</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Me encanta recibir las fotos diarias. Me da mucha tranquilidad saber que está en buenas manos mientras trabajo."</p>
+          <div class="testi-author">
+            <strong>Carlos Andrés</strong>
+            <span>Dueño de Luna</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Sinucan ha cambiado la energía de Jacob. Ahora está mucho más tranquilo en casa después de sus paseos."</p>
+          <div class="testi-author">
+            <strong>Andrea Gómez</strong>
+            <span>Dueña de Jacob</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal">❓ FAQ</span>
+        <h2 class="section-title reveal">Preguntas Frecuentes</h2>
+        <p class="section-subtitle reveal">Resolvemos tus dudas para que dejes a tu peludo en las mejores manos.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿En qué zonas de Montería trabajan?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Trabajamos en la zona urbana de Montería, cubriendo barrios como El Recreo, La Castellana, Monteverde, Pasatiempo, La Pradera, Los Ángeles, El Edén y muchos más. Si no estás seguro si llegamos a tu barrio, ¡escríbenos por WhatsApp y te confirmamos!</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Puedo ver por dónde pasea mi perro?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>¡Claro que sí! Contamos con rastreo GPS en tiempo real. Te enviaremos un reporte detallado con fotos, mapa del recorrido y avisos de orina/popó después de cada paseo.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Qué pasa si mi perro es agresivo con otros?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>En Sinucan realizamos una evaluación previa. Si tu perro necesita paseos individuales para su seguridad y la de los demás, podemos agendar paseos personalizados sin costo adicional en el plan.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Cuánto dura cada paseo?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Dependiendo del plan que elijas, el paseo puede ser de 30 minutos, 45 minutos o 1 hora. Cada duración está pensada según el nivel de energía y necesidades de tu mascota. Si no sabes cuál elegir, te asesoramos gratis.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Qué incluye el reporte de cada paseo?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Al finalizar cada paseo te enviamos por WhatsApp: fotos y videos de tu mascota, mapa GPS del recorrido realizado, registro de si hizo orina y/o popó, y observaciones sobre su comportamiento durante el paseo.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Tienen seguro o cobertura en caso de accidente?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>La seguridad de tu mascota es nuestra prioridad. Nuestros paseadores están capacitados en primeros auxilios caninos y siempre llevan un kit de emergencia. En caso de cualquier incidente, actuamos de inmediato y te notificamos al instante.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Cuántos perros pasean al mismo tiempo?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Manejamos grupos reducidos de máximo 3-4 perros compatibles en temperamento y tamaño. Esto garantiza que cada mascota reciba la atención que merece. También ofrecemos paseos individuales si lo prefieres.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Con qué frecuencia debo bañar a mi perro?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Lo recomendado es bañar a tu perro cada 3-4 semanas. Bañarlo con demasiada frecuencia puede resecar su piel. En Sinucan usamos productos especializados que cuidan el pH natural de su pelaje. ¡Agenda tu cita de baño con nosotros!</p>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Cómo agendo un servicio con Sinucan?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>¡Es muy fácil! Puedes agendar tu servicio a través de nuestro formulario de contacto aquí en la web, o directamente por WhatsApp al +57 304 563 5985. Te respondemos en menos de 1 hora en horario laboral.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ CTA -->
+      <div class="faq-cta reveal">
+        <p>¿Tienes otra pregunta? 👋</p>
+        <a href="https://wa.me/573045635985" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Preguntarnos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">&times;</button><img src="" alt="Preview"></div>
+
+
+
+  <!-- Tips para Perros -->
+  <section class="tips-section" id="tips">
+    <div class="container">
+      <span class="section-tag reveal">🐶 Consejos</span>
+      <h2 class="section-title reveal">Tips para tu mascota</h2>
+      <p class="section-subtitle reveal">Información importante que todo dueño debe saber para el bienestar de su
+        mascota</p>
+
+      <div class="tips-grid">
+
+        <div class="tip-card reveal tip-emergency">
+          <div class="tip-icon-wrap"><i class="fas fa-exclamation-triangle"></i></div>
+          <h3>Signos de Emergencia</h3>
+          <p class="tip-intro">Lleva a tu perro al veterinario de inmediato si presenta:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Dificultad para respirar o jadeo excesivo</li>
+            <li><i class="fas fa-circle-dot"></i> Vómito o diarrea con sangre</li>
+            <li><i class="fas fa-circle-dot"></i> Convulsiones o pérdida de conocimiento</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <ul class="tip-list">
+              <li><i class="fas fa-circle-dot"></i> Abdomen muy hinchado y rígido (Torsión)</li>
+              <li><i class="fas fa-circle-dot"></i> No puede caminar o se arrastra</li>
+              <li><i class="fas fa-circle-dot"></i> Sangrado que no para en 5 minutos</li>
+            </ul>
+            <div class="tip-cta"><i class="fas fa-phone"></i> Llamar al Vet de Emergencias</div>
+          </div>
+        </div>
+
+        <div class="tip-card reveal">
+          <div class="tip-icon-wrap"><i class="fas fa-thermometer-half"></i></div>
+          <h3>Mi Perro Está Enfermo</h3>
+          <p class="tip-intro">Señales de alerta que indican que no se siente bien:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Pérdida de apetito por más de 24 h</li>
+            <li><i class="fas fa-circle-dot"></i> Letargo extremo o tristeza inusual</li>
+            <li><i class="fas fa-circle-dot"></i> Ojos o nariz con secreciones</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <ul class="tip-list">
+              <li><i class="fas fa-circle-dot"></i> Orina muy oscura o escasa</li>
+              <li><i class="fas fa-circle-dot"></i> Rascado excesivo o pérdida de pelo</li>
+              <li><i class="fas fa-circle-dot"></i> Temperatura corporal superior a 39.5°C</li>
+            </ul>
+            <p><strong>Primeros Auxilios:</strong> Mantén a tu mascota hidratada y en un lugar fresco. No automediques
+              nunca a tu perro, medicamentos humanos como el ibuprofeno son tóxicos.</p>
+          </div>
+        </div>
+
+        <div class="tip-card reveal">
+          <div class="tip-icon-wrap"><i class="fas fa-utensils"></i></div>
+          <h3>Alimentación Saludable</h3>
+          <p class="tip-intro">Una buena dieta es la base de una mascota feliz:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Agua fresca y limpia siempre disponible</li>
+            <li><i class="fas fa-circle-dot"></i> Evita chocolate, uvas, cebolla y ajo</li>
+            <li><i class="fas fa-circle-dot"></i> Divide la comida en 2-3 porciones</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <ul class="tip-list">
+              <li><i class="fas fa-circle-dot"></i> Consulta el peso ideal con tu veterinario</li>
+              <li><i class="fas fa-circle-dot"></i> No des sobras condimentadas</li>
+              <li><i class="fas fa-circle-dot"></i> Snacks sanos: zanahoria, manzana (sin semillas)</li>
+            </ul>
+            <p><strong>Dato Importante:</strong> Espera al menos 1 hora después de comer antes de realizar ejercicio
+              intenso para evitar torsión gástrica.</p>
+          </div>
+        </div>
+
+        <div class="tip-card reveal">
+          <div class="tip-icon-wrap"><i class="fas fa-sun"></i></div>
+          <h3>Golpe de Calor</h3>
+          <p class="tip-intro">En Montería el calor es fuerte, protege a tu perro:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Evita paseos entre las 10am y 4pm</li>
+            <li><i class="fas fa-circle-dot"></i> Revisa que el suelo no queme sus huellas</li>
+            <li><i class="fas fa-circle-dot"></i> Nunca lo dejes solo en un carro cerrado</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <p><strong>¿Cómo actuar?</strong> Si jadea mucho y está débil, refréscalo con agua templada (no helada) en
+              panza y patas, y llévalo a la sombra con ventilación.</p>
+          </div>
+        </div>
+
+        <div class="tip-card reveal">
+          <div class="tip-icon-wrap"><i class="fas fa-bug"></i></div>
+          <h3>Pulgas y Garrapatas</h3>
+          <p class="tip-intro">Mantén los parásitos lejos de tu hogar:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Revisa su pelaje después de cada paseo</li>
+            <li><i class="fas fa-circle-dot"></i> Usa collares o pipetas preventivas</li>
+            <li><i class="fas fa-circle-dot"></i> Desparasita internamente cada 3 meses</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <p>Las garrapatas pueden transmitir enfermedades graves como la Ehrlichia. Si ves a tu perro decaído o con
+              fiebre después de verle una garrapata, ve al veterinario.</p>
+          </div>
+        </div>
+
+        <div class="tip-card reveal">
+          <div class="tip-icon-wrap"><i class="fas fa-hand-holding-heart"></i></div>
+          <h3>Higiene y Dental</h3>
+          <p class="tip-intro">La limpieza también es salud preventiva:</p>
+          <ul class="tip-list">
+            <li><i class="fas fa-circle-dot"></i> Cepilla sus dientes al menos 3 veces por semana</li>
+            <li><i class="fas fa-circle-dot"></i> Limpia sus oídos con productos especiales</li>
+            <li><i class="fas fa-circle-dot"></i> Baños mensuales para no dañar su piel</li>
+          </ul>
+          <button class="read-more-btn" onclick="toggleTip(this)">Leer más <i class="fas fa-chevron-down"></i></button>
+          <div class="tip-extra">
+            <p>El mal aliento no es normal, puede indicar sarro o infecciones. Usa juguetes masticables que ayuden a
+              limpiar sus dientes de forma natural.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <h2 class="section-title reveal">Contáctanos</h2>
+      <p class="section-subtitle reveal">¡Estamos listos para consentir a tu mascota!</p>
+      <div class="contact-wrapper reveal">
+        <div class="contact-info-card">
+          <h3>Información de contacto</h3>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <h4>Ubicación</h4>
+              <p>Montería, Córdoba, Colombia</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📱</div>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+57 304 563 5985</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>sinucan19@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">⏰</div>
+            <div>
+              <h4>Horario</h4>
+              <p>Lun - Sáb: 6:00 AM - 6:00 PM</p>
+            </div>
+          </div>
+          <div style="margin-top:24px;">
+            <h4 style="font-family:var(--font-heading);margin-bottom:12px;">Síguenos</h4>
+            <div class="footer-social">
+              <a href="https://www.instagram.com/sinucantour?igsh=d21yZXg4ZmNwN2Nh" target="_blank"><i
+                  class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group"><label for="name">Nombre completo</label><input type="text" id="name" name="name"
+                  placeholder="Tu nombre" required></div>
+              <div class="form-group"><label for="phone">Teléfono</label><input type="tel" id="phone" name="phone"
+                  placeholder="Tu teléfono" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="address">Dirección de domicilio</label><input type="text" id="address"
+                  name="address" placeholder="Ej: Calle 20 #15-30" required></div>
+              <div class="form-group"><label for="breed">Raza del perro</label><input type="text" id="breed"
+                  name="breed" placeholder="Ej: Golden Retriever" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="age">Edad de la mascota</label><input type="text" id="age" name="age"
+                  placeholder="Ej: 2 años" required></div>
+              <div class="form-group"><label for="service">Servicio</label><select id="service" name="service">
+                  <option value="">Selecciona un servicio</option>
+                  <option>Paseo 1 Jornada</option>
+                  <option>Paseo 2 Jornadas</option>
+                  <option>Paseo Diario</option>
+                  <option>Paseo Dominical</option>
+                  <option>Baño Canino</option>
+                  <option>Tienda Virtual</option>
+                  <option>Sinucan Food</option>
+                </select></div>
+            </div>
+            <div class="form-group"><label for="condition">¿Presenta alguna enfermedad?</label><textarea id="condition"
+                name="condition" placeholder="Cuéntanos si tiene alguna condición especial o enfermedad..."></textarea>
+            </div>
+            <div class="form-group"><label for="message">Mensaje adicional</label><textarea id="message" name="message"
+                placeholder="Cualquier otra información relevante..."></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center"><i
+                class="fas fa-paper-plane"></i> Enviar Mensaje</button>
+          </form>
+          <div class="form-success">
+            <div class="success-icon">🎉</div>
+            <h3>¡Mensaje enviado!</h3>
+            <p>Te responderemos lo antes posible. ¡Gracias por confiar en Sinucan!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart System -->
+  <button class="cart-float" id="cartBtn" style="display:none;">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Tu Carrito</h3>
+      <button class="cart-close" id="closeCart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: $<span id="cartTotal">0</span></div>
+      <button class="btn btn-primary" id="checkoutBtn" style="width:100%;justify-content:center"><i
+          class="fab fa-whatsapp"></i> Pedir por WhatsApp</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-cta-strip">
+      <div class="container">
+        <div class="footer-cta-inner">
+          <div>
+            <p class="footer-cta-title">🐾 ¿Listo para darle el mejor paseo a tu peludo?</p>
+            <p class="footer-cta-sub">Agenda hoy y recibe el primer paseo con descuento.</p>
+          </div>
+          <a href="https://wa.me/573045635985" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Reservar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo" style="font-size:2rem">Sinu<span>can</span> 🐾</a>
+          <p>Servicio profesional de paseo canino en Montería, Córdoba. Tu mascota en las mejores manos.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/sinucantour?igsh=d21yZXg4ZmNwN2Nh" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://wa.me/573045635985" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4><i class="fas fa-compass" style="color:var(--primary); margin-right:8px;"></i> Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">🏠 Inicio</a></li>
+            <li><a href="#nosotros">🐶 Quiénes Somos</a></li>
+            <li><a href="#servicios">🐾 Servicios</a></li>
+            <li><a href="#faq">❓ FAQ</a></li>
+            <li><a href="#tips">💡 Tips</a></li>
+            <li><a href="#contacto">✉️ Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4><i class="fas fa-paw" style="color:var(--primary); margin-right:8px;"></i> Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="#servicios">🦮 Paseos Caninos</a></li>
+            <li><a href="#servicios">🛁 Baño y Spa</a></li>
+            <li><a href="#servicios">🛒 Tienda Virtual</a></li>
+            <li><a href="#servicios">🦴 Sinucan Food</a></li>
+          </ul>
+          <h4 style="margin-top:24px;"><i class="fas fa-clock" style="color:var(--primary); margin-right:8px;"></i> Horarios</h4>
+          <ul class="footer-links">
+            <li>📅 Lunes – Sábado</li>
+            <li>⏰ 7:00 am – 6:00 pm</li>
+            <li>🌞 Domingos y festivos</li>
+            <li>⏰ 8:00 am – 1:00 pm</li>
+          </ul>
+        </div>
+        <div>
+          <h4><i class="fas fa-phone-alt" style="color:var(--primary); margin-right:8px;"></i> Contáctanos</h4>
+          <ul class="footer-links">
+            <li><a href="#">📍 Montería, Córdoba</a></li>
+            <li><a href="tel:+573045635985">📱 +57 304 563 5985</a></li>
+            <li><a href="mailto:sinucan19@gmail.com">✉️ sinucan19@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/sinucantour" target="_blank">📸 @sinucantour</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Sinucan · Hecho con 💜 para las mascotas de Montería 🐾</p>
+        <p class="footer-bottom-links">
+          <a href="#inicio">Inicio</a> ·
+          <a href="#servicios">Servicios</a> ·
+          <a href="#contacto">Contacto</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/573045635985" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/performance.js" defer></script>
+  
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('✓ Service Worker registrado'))
+        .catch(err => console.log('Service Worker error:', err));
+    }
+  </script>
+</body>
+
+</html>

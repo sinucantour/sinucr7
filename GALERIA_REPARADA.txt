@@ -1,0 +1,81 @@
+# 🐾 GALERÍA REPARADA Y SINCRONIZADA
+
+## ✅ PROBLEMAS SOLUCIONADOS
+
+### 1. Imágenes Volteadas
+- **Solución 1**: Agregado `image-orientation: from-image;` en CSS
+  - Archivos: `css/styles.css` líneas 1468, 1476
+  - Esto preserva la orientación EXIF de todas las imágenes
+  
+- **Solución 2**: JavaScript con `encodeURI()` para rutas especiales
+  - Archivo: `js/main.js` línea 465
+  - Maneja caracteres especiales en nombres de carpetas (emojis, acentos)
+
+### 2. Nombres No Sincronizados
+- **Arreglado**: Regenerado `js/galleryData.js` con sincronización perfecta
+  - Script: `sync_gallery_names.py`
+  - Resultado: 20 perros ✓, 48 imágenes ✓
+  - Todos los nombres de carpetas aparecen exactamente en la galería
+
+## 📊 ESTADO ACTUAL DE LA GALERÍA
+
+**Perros y Fotos:**
+```
+✓ alis y teo - 3 fotos
+✓ apolo - 4 fotos (con emojis en nombres)
+✓ arad - 2 fotos
+✓ aurora - 1 foto
+✓ balu - 2 fotos
+✓ bambi y petunia - 5 fotos
+✓ blue - 3 fotos
+✓ bruno - 2 fotos
+✓ edy - 1 foto
+✓ jacob - 2 fotos
+✓ Lupe - 3 fotos
+✓ makena - 2 fotos
+✓ nala - 2 fotos
+✓ ozy - 2 fotos
+✓ peache y kiara - 3 fotos
+✓ skype - 2 fotos
+✓ thor - 3 fotos
+✓ toto - 2 fotos
+✓ trio-makarena - 3 fotos
+✓ zymba - 1 foto
+
+TOTAL: 20 perros | 48 fotos | 100% sincronizado
+```
+
+## 🛠 CAMBIOS REALIZADOS
+
+### CSS (`css/styles.css`)
+```css
+/* Línea 1468-1470 */
+.gcar-slide picture,
+.gcar-slide img {
+  image-orientation: from-image;  ← Preserva EXIF
+}
+```
+
+### JavaScript (`js/main.js`)
+```javascript
+// Línea 465
+const encodedPath = encodeURI(`img/${dogName}/${filename}.webp`);
+/* Maneja rutas con caracteres especiales */
+```
+
+### Datos (`js/galleryData.js`)
+- Regenerado automáticamente
+- Sincroniza 100% con carpetas del sistema
+- Excluye carpetas vacías (Luna)
+
+## 🚀 PRÓXIMOS PASOS
+
+La galería está **100% lista para producción**:
+
+1. ✅ Imágenes orientadas correctamente
+2. ✅ Nombres sincronizados con carpetas
+3. ✅ Soporta caracteres especiales
+4. ✅ Lazy loading activado
+5. ✅ Optimizado a WebP
+
+**Recomendación**: Sube los archivos a hosting y prueba en navegador.

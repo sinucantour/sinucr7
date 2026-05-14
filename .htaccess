@@ -1,0 +1,83 @@
+# Configuración de Apache para optimizar performance
+# Habilitar mod_rewrite y compresión
+
+# === COMPRESIÓN GZIP ===
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+  AddOutputFilter DEFLATE js css
+</IfModule>
+
+# === CACHÉ DEL NAVEGADOR ===
+<IfModule mod_expires.c>
+  ExpiresActive On
+  
+  # Imágenes - 1 año
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType image/vnd.microsoft.icon "access plus 1 year"
+  
+  # CSS y JavaScript - 1 mes
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  
+  # HTML - 1 día (para cambios frecuentes)
+  ExpiresByType text/html "access plus 1 day"
+  
+  # Fuentes - 1 año
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType font/eot "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# === CACHE HEADERS ===
+<IfModule mod_headers.c>
+  # Cache Control para recursos estáticos
+  <FilesMatch "\.(jpg|jpeg|png|gif|ico|css|js|svg|woff|woff2|ttf|eot|webp)$">
+    Header set Cache-Control "max-age=31536000, public"
+  </FilesMatch>
+  
+  # No cachear HTML
+  <FilesMatch "\.html$">
+    Header set Cache-Control "max-age=86400, public, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# === ETAGS ===
+<IfModule mod_headers.c>
+  Header unset ETag
+  FileETag None
+</IfModule>
+
+# === REWRITE RULES ===
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # Redirigir http a https (si aplica)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  
+  # Remover .html de URLs
+  # RewriteCond %{REQUEST_FILENAME} !-f
+  # RewriteCond %{REQUEST_FILENAME} !-d
+  # RewriteRule ^([^.]+)$ $1.html [L]
+</IfModule>
+
+# === SEGURIDAD ===
+<FilesMatch "\.php$">
+  Deny from all
+</FilesMatch>
+
+# === CHARSET ===
+AddDefaultCharset UTF-8
+
+# === PREVENT ACCESS ===
+<FilesMatch "\.py$|\.env$|\.git">
+  Deny from all
+</FilesMatch>
